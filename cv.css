@@ -1,0 +1,367 @@
+
+
+:root {
+  --bleu-acier: #1c3d5a;
+  --bleu-fonce: #0f2438;
+  --orange-soudure: #e8762c;
+  --gris-clair: #f4f6f8;
+  --gris-texte: #4a5560;
+  --blanc: #ffffff;
+  --bordure: #dfe4e8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  color: var(--gris-texte);
+  background: var(--gris-clair);
+  line-height: 1.5;
+}
+
+.page {
+  display: flex;
+  max-width: 1100px;
+  margin: 30px auto;
+  background: var(--blanc);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
+  min-height: 100vh;
+}
+
+/* ==================== SIDEBAR ==================== */
+
+.sidebar {
+  width: 300px;
+  background: var(--bleu-fonce);
+  color: var(--blanc);
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.avatar-wrap {
+  text-align: center;
+}
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 18px;
+  border: 4px solid var(--orange-soudure);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.sidebar-name {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-title {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--orange-soudure);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.s-section-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--orange-soudure);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+
+.contact-list {
+  list-style: none;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-list .label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 2px;
+}
+
+.contact-list .value {
+  color: var(--blanc);
+  font-weight: 400;
+}
+
+/* Badge certification ISO */
+
+.cert-badge {
+  background: rgba(232, 118, 44, 0.12);
+  border: 1px solid rgba(232, 118, 44, 0.4);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.cert-norm {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--orange-soudure);
+  margin-bottom: 6px;
+}
+
+.cert-detail {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.cert-detail strong {
+  color: var(--blanc);
+}
+
+/* Barres de compétences */
+
+.skill-item {
+  margin-bottom: 14px;
+}
+
+.skill-name {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.skill-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--orange-soudure), #ffa05c);
+  border-radius: 4px;
+}
+
+/* ==================== MAIN CONTENT ==================== */
+
+.main {
+  flex: 1;
+  padding: 50px 48px;
+}
+
+.main-header {
+  border-bottom: 3px solid var(--bleu-acier);
+  padding-bottom: 20px;
+  margin-bottom: 36px;
+}
+
+.main-header h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 2.4rem;
+  color: var(--bleu-fonce);
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+.job-title {
+  font-size: 1.05rem;
+  color: var(--orange-soudure);
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  color: var(--gris-texte);
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.section {
+  margin-bottom: 38px;
+}
+
+.section-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--bleu-fonce);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.section-title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  bottom: 2px;
+  width: 5px;
+  background: var(--orange-soudure);
+  border-radius: 2px;
+}
+
+/* Timeline (Expérience / Formation) */
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tl-item {
+  display: flex;
+  gap: 24px;
+  position: relative;
+}
+
+.tl-date {
+  flex: 0 0 70px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--blanc);
+  background: var(--bleu-acier);
+  text-align: center;
+  padding: 10px 6px;
+  border-radius: 6px;
+  align-self: flex-start;
+  line-height: 1.3;
+}
+
+.tl-content {
+  flex: 1;
+  border-left: 2px solid var(--bordure);
+  padding-left: 20px;
+}
+
+.tl-content h3 {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--bleu-fonce);
+  margin-bottom: 4px;
+}
+
+.tl-content .org {
+  font-size: 0.85rem;
+  color: var(--orange-soudure);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.tl-content p {
+  font-size: 0.88rem;
+  color: var(--gris-texte);
+}
+
+/* Grille compétences techniques */
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.tech-item {
+  background: var(--gris-clair);
+  border-left: 4px solid var(--orange-soudure);
+  padding: 12px 16px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--bleu-fonce);
+  border-radius: 4px;
+}
+
+/* Tableau qualification ISO */
+
+.iso-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.iso-table thead th {
+  background: var(--bleu-fonce);
+  color: var(--blanc);
+  text-align: left;
+  padding: 12px 14px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.iso-table tbody td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--bordure);
+}
+
+.iso-table tbody tr:nth-child(even) {
+  background: var(--gris-clair);
+}
+
+.weld-tag {
+  display: inline-block;
+  background: var(--orange-soudure);
+  color: var(--blanc);
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 0.82rem;
+}
+
+
+
+@media (max-width: 850px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main {
+    padding: 36px 28px;
+  }
+}
